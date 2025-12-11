@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{CBA5AEA0-7E33-4F6B-A5F8-4531CA54FA7E}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>LoginRegisterForm1</RootNamespace>
+    <AssemblyName>LoginRegisterForm1</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Cruz.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cruz.Designer.cs">
+      <DependentUpon>Cruz.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CruzEducation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CruzEducation.Designer.cs">
+      <DependentUpon>CruzEducation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CruzHobbies.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CruzHobbies.Designer.cs">
+      <DependentUpon>CruzHobbies.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CruzMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CruzMessage.Designer.cs">
+      <DependentUpon>CruzMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CruzSkills.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CruzSkills.Designer.cs">
+      <DependentUpon>CruzSkills.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Espayos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Espayos.Designer.cs">
+      <DependentUpon>Espayos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EspayosEducation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EspayosEducation.Designer.cs">
+      <DependentUpon>EspayosEducation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EspayosHobbies.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EspayosHobbies.Designer.cs">
+      <DependentUpon>EspayosHobbies.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EspayosMEssage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EspayosMEssage.Designer.cs">
+      <DependentUpon>EspayosMEssage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EspayosSkills.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EspayosSkills.Designer.cs">
+      <DependentUpon>EspayosSkills.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HomePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HomePage.Designer.cs">
+      <DependentUpon>HomePage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ludovice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ludovice.Designer.cs">
+      <DependentUpon>Ludovice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LudoviceEducation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LudoviceEducation.Designer.cs">
+      <DependentUpon>LudoviceEducation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LudoviceHobbies.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LudoviceHobbies.Designer.cs">
+      <DependentUpon>LudoviceHobbies.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LudoviceMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LudoviceMessage.Designer.cs">
+      <DependentUpon>LudoviceMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LudoviceSkills.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LudoviceSkills.Designer.cs">
+      <DependentUpon>LudoviceSkills.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Resurreccion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Resurreccion.Designer.cs">
+      <DependentUpon>Resurreccion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ResurreccionEducation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ResurreccionEducation.Designer.cs">
+      <DependentUpon>ResurreccionEducation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ResurreccionHobbies.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ResurreccionHobbies.Designer.cs">
+      <DependentUpon>ResurreccionHobbies.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ResurreccionMessage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ResurreccionMessage.Designer.cs">
+      <DependentUpon>ResurreccionMessage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ResurreccionSkills.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ResurreccionSkills.Designer.cs">
+      <DependentUpon>ResurreccionSkills.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SignIn.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SignIn.Designer.cs">
+      <DependentUpon>SignIn.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SignUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SignUp.Designer.cs">
+      <DependentUpon>SignUp.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Cruz.resx">
+      <DependentUpon>Cruz.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CruzEducation.resx">
+      <DependentUpon>CruzEducation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CruzHobbies.resx">
+      <DependentUpon>CruzHobbies.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CruzMessage.resx">
+      <DependentUpon>CruzMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CruzSkills.resx">
+      <DependentUpon>CruzSkills.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Espayos.resx">
+      <DependentUpon>Espayos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EspayosEducation.resx">
+      <DependentUpon>EspayosEducation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EspayosHobbies.resx">
+      <DependentUpon>EspayosHobbies.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EspayosMEssage.resx">
+      <DependentUpon>EspayosMEssage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EspayosSkills.resx">
+      <DependentUpon>EspayosSkills.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HomePage.resx">
+      <DependentUpon>HomePage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ludovice.resx">
+      <DependentUpon>Ludovice.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LudoviceEducation.resx">
+      <DependentUpon>LudoviceEducation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LudoviceHobbies.resx">
+      <DependentUpon>LudoviceHobbies.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LudoviceMessage.resx">
+      <DependentUpon>LudoviceMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LudoviceSkills.resx">
+      <DependentUpon>LudoviceSkills.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resurreccion.resx">
+      <DependentUpon>Resurreccion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ResurreccionEducation.resx">
+      <DependentUpon>ResurreccionEducation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ResurreccionHobbies.resx">
+      <DependentUpon>ResurreccionHobbies.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ResurreccionMessage.resx">
+      <DependentUpon>ResurreccionMessage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ResurreccionSkills.resx">
+      <DependentUpon>ResurreccionSkills.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SignIn.resx">
+      <DependentUpon>SignIn.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="SignUp.resx">
+      <DependentUpon>SignUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\c6efb3bd-16ae-4dfb-a7c6-41b30336ab42.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\8b19a43a-41b2-4c97-8928-0f8bbedac057.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\image %2849%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logout.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\left.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
